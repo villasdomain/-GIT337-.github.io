@@ -1,0 +1,8 @@
+/* style.css */
+h1 {
+    font-size: 2.5rem;
+    color: #ff1493;
+    text-align: center;
+    margin: 0.5rem 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
